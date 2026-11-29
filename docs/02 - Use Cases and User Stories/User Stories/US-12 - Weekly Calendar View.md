@@ -1,4 +1,4 @@
-# US-13 - Weekly Calendar View (new)
+# US-12 - Weekly Calendar View (new)
 
 ## User story
 
