@@ -30,24 +30,24 @@ There are three kinds of people (personas, actors) that  are going to use Campus
 
 ## Functional Requirements
 
-| FR ID Num | Requirement                                                  | Use Case | User Story |
-| --------- | ------------------------------------------------------------ | -------- | ---------- |
-| FR-01     | The user should be able to make an account with their name, email and a password. The email can't already be used and the password has to be at least 8 characters. | UC-01    | US-01      |
-| FR-02     | The user should be able to log in with their email and password and log out when they are done. Nobody else should be able to see their planner. | UC-02    | US-02      |
-| FR-03     | The user should be able to add an item like an assignment, test, project or meeting. It needs a title and a due date. | UC-03    | US-05      |
-| FR-04     | The user should be able to add something that repeats, like a class, club meeting or job shift, so they don't have to type it in every week. | UC-04    | US-06      |
-| FR-05     | The user should be able to change an item, like the due date or time, and then save it or cancel. | UC-05    | US-07      |
-| FR-06     | The user should be able to delete an item they don't need anymore. The app asks "are you sure?" first. | UC-06    | US-04      |
-| FR-07     | The user should be able to mark an item as done. It stays in the list so they can see they finished it. | UC-07    | US-08      |
-| FR-08     | The user should be able to pick a bunch of finished items and delete them all at once. | UC-08    | US-04      |
-| FR-09     | The user should be able to add a class or activity with a name, a color and a class code if it has one (like CS312). | UC-09    | none       |
-| FR-10     | The user should be able to drop a class. The app warns them that all the items for that class will get deleted too. | UC-10    | none       |
-| FR-11     | The user should be able to filter the list so it only shows one class or activity at a time, or pick "All" to see everything. | UC-11    | US-03      |
-| FR-12     | The user should be able to filter the list by type, like only tests or only job shifts, or pick "All". | UC-12    | US-09      |
-| FR-13     | The user should be able to see a weekly calendar with all their stuff on the right days and go to the next or last week. | UC-13    | US-13      |
-| FR-14     | The app should send the user an email every morning with everything due that week, in order by date. | UC-14    | US-10      |
-| FR-15     | The user should be able to turn the daily email on or off. It is on when you first make your account. | UC-15    | US-11      |
-| FR-16     | The admin should be able to delete a user and all of their stuff. | UC-16    | US-12      |
+| FR ID Num | Actors | Requirement                                                  | Use Case | User Story |
+| --------- | ------ | ------------------------------------------------------------ | -------- | ---------- |
+| FR-01     | Sally, Carl | The user should be able to make an account with their name, email and a password. The email can't already be used and the password has to be at least 8 characters. | UC-01    | US-01      |
+| FR-02     | Sally, Carl | The user should be able to log in with their email and password and log out when they are done. Nobody else should be able to see their planner. | UC-02    | US-02      |
+| FR-03     | Sally, Carl | The user should be able to add an item like an assignment, test, project or meeting. It needs a title and a due date. | UC-03    | US-05      |
+| FR-04     | Sally, Carl | The user should be able to add something that repeats, like a class, club meeting or job shift, so they don't have to type it in every week. | UC-04    | US-06      |
+| FR-05     | Sally, Carl | The user should be able to change an item, like the due date or time, and then save it or cancel. | UC-05    | US-07      |
+| FR-06     | Sally, Carl | The user should be able to delete an item they don't need anymore. The app asks "are you sure?" first. | UC-06    | US-04      |
+| FR-07     | Sally, Carl | The user should be able to mark an item as done. It stays in the list so they can see they finished it. | UC-07    | US-08      |
+| FR-08     | Sally, Carl | The user should be able to pick a bunch of finished items and delete them all at once. | UC-08    | US-04      |
+| FR-09     | Sally, Carl | The user should be able to add a class or activity with a name, a color and a class code if it has one (like CS312). | UC-09    | none       |
+| FR-10     | Sally, Carl | The user should be able to drop a class. The app warns them that all the items for that class will get deleted too. | UC-10    | none       |
+| FR-11     | Sally, Carl | The user should be able to filter the list so it only shows one class or activity at a time, or pick "All" to see everything. | UC-11    | US-03      |
+| FR-12     | Sally, Carl | The user should be able to filter the list by type, like only tests or only job shifts, or pick "All". | UC-12    | US-09      |
+| FR-13     | Sally, Carl | The user should be able to see a weekly calendar with all their stuff on the right days and go to the next or last week. | UC-13    | US-13      |
+| FR-14     | System, Sally, Carl | The app should send the user an email every morning with everything due that week, in order by date. | UC-14    | US-10      |
+| FR-15     | Sally, Carl | The user should be able to turn the daily email on or off. It is on when you first make your account. | UC-15    | US-11      |
+| FR-16     | Admin, Sally, Carl | The admin should be able to delete a user and all of their stuff. | UC-16    | US-12      |
 
 
 
